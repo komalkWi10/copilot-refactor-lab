@@ -60,3 +60,4 @@ def test_bubble_sort_mutates_and_returns_the_same_list():
 )
 def test_sum_of_squares(numbers, expected):
     assert sum_of_squares(numbers) == expected
+
